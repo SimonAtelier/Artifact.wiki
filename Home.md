@@ -7,9 +7,9 @@
 Extrudes a circle along the current curve.
 #### Flags:
 **`[h]`** hollow<br />
-**`[w]`** width<br />
+**`[w][]`** widths<br />
 **`[wf]`** wireframe<br />
-**`[r]`** rotation<br />
+**`[r][]`** rotations<br />
 **`[rs]`** rotation segments<br />
 **`[points]`** points<br />
 **`[res]`** resolution<br />
@@ -21,7 +21,7 @@ Extrudes a circle along the current curve.
 #### Desc: 
 Creates a pathway along the current curve.
 #### Flags:
-**`[w]`** width<br />
+**`[w][]`** widths<br />
 **`[s]`** stack<br />
 **`[sl]`** slabs<br />
 **`[drop]`** drop<br />
