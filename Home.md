@@ -1,18 +1,28 @@
 # Artifact Commands
 
-***
-
-## /art pipe <pattern> [h] [w] [wf] [r] [rs] [points] [res]
+### `/art pipe <pattern> [h] [w] [wf] [r] [rs] [points] [res]`
+#### Permission:
+`artifact.pipe`
 #### Desc: 
 Extrudes a circle along the current curve.
 #### Flags:
-**[h]** hollow<br />
-**[w]** width<br />
-**[wf]** wireframe<br />
-**[r]** rotation<br />
-**[rs]** rotation segments<br />
-**[points]** points<br />
-**[res]** resolution<br />
+**`[h]`** hollow<br />
+**`[w]`** width<br />
+**`[wf]`** wireframe<br />
+**`[r]`** rotation<br />
+**`[rs]`** rotation segments<br />
+**`[points]`** points<br />
+**`[res]`** resolution<br />
 #### Example:
-#### Permission
-artifact.pipe
+
+### `/art build <pattern> [w] [s] [sl] [drop]`
+#### Permission:
+`artifact.build`
+#### Desc: 
+Creates a pathway along the current curve.
+#### Flags:
+**`[w]`** width<br />
+**`[s]`** stack<br />
+**`[sl]`** slabs<br />
+**`[drop]`** drop<br />
+#### Example:
