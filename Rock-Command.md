@@ -12,5 +12,5 @@ Erzeugt eine Stein- bzw. Felsstruktur.
 **`[w]`** width<br />
 **`[h]`** hollow<br />
 **`[wf]`** wireframe<br />
-**`rngMin`** range minimum<br />
-**`rngMax`** range maximum<br />
+**`[rngMin]`** range minimum<br />
+**`[rngMax]`** range maximum<br />
