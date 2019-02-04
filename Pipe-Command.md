@@ -19,7 +19,7 @@ Bsp: rs4 → Quadrat<br />
 Bsp: rs8 → Oktagon usw.<br />
 
 
-Die Flags **`[wf]`**, **`[h]`** und **`[points]`** überschreiben sich in der aufgeführten Reihenfolge. Wird keines der genannten Flags verwendet, dann ist die Standardeinstellung eine „solide“ Form. Werden also mehrere dieser Flags in einem Kommand verwendet, dann hat nur eines dieser entsprechend seiner Priorität Gültigkeit.<br />
+Die Flags **`[wf]`**, **`[h]`** und **`[points]`** überschreiben sich in der aufgeführten Reihenfolge. Wird keines der genannten Flags verwendet, dann ist die Standardeinstellung eine „solide“ Form. Werden also mehrere dieser Flags in einem Befehl verwendet, dann hat nur eines dieser entsprechend seiner Priorität Gültigkeit.<br />
 
 **Beispiel:**<br />
 **`/art pipe 251 w10,30,10 rs4 r0,360 res20 wf`**<br /><br />
