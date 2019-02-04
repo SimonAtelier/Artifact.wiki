@@ -14,3 +14,4 @@ Erzeugt eine Stein- bzw. Felsstruktur.
 **`[wf]`** wireframe<br />
 **`[rngMin]`** range minimum<br />
 **`[rngMax]`** range maximum<br />
+**`[yoff]`** y offset<br />
