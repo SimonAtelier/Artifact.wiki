@@ -12,6 +12,7 @@ Extrudiert eine Kreisform entlang der aktuellen Kurve.
 **`[wf]`** wireframe exdrudiert die Kreisform als Drahtgittermodell<br />
 **`[h]`** hollow extrudiert die Kreisform als Hohlkörper<br />
 **`[points]`** es werden lediglich die Eckpunkte der Kreisform platziert<br />
+**`[res]`** resolution legt die Auflösung der aktuellen Kurve fest (Abstand der Kurvensegmente)<br />
 **`[rs]`** rotationsegments legt die Anzahl der Kreissegmente fest (bezieht sich auf die zu extrudierende Grundform) <br />
 Bsp: rs3 → Dreieck<br />
 Bsp: rs4 → Quadrat<br />
