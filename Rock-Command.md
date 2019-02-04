@@ -7,6 +7,8 @@
 Erzeugt eine Stein- bzw. Felsstruktur.
 
 ### flags:
-**`[dim]`**<br />
+**`[dim]`** dimension<br />
 **`[s]`**<br />
-**`[w]`**<br />
+**`[w]`** width<br />
+**`[h]`** hollow<br />
+**`[wf]`** wireframe<br />
