@@ -36,9 +36,9 @@ Extrudes a circular shape along the current curve.
 * `[points]` *points* - places only the edge points of the extruded shape
 * `[res]` *resolution* - determines the resolution of the current curve (distance between the segments)
 * `[rs]` *rotationsegments* - determines the number of circle segments (shape to extrude)
-Example: `rs3` → Triangle
-Example: `rs4` → Quad
-Example: `rs8` → Octagon
+Example: `rs3` → Triangle<br />
+Example: `rs4` → Quad<br />
+Example: `rs8` → Octagon<br />
 
 **Example:**<br />
 **`/art pipe 251 w10,30,10 rs4 r0,360 res20 wf`**<br /><br />
