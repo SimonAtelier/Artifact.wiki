@@ -39,6 +39,7 @@ Extrudes a circular shape along the current curve.
 Example: `rs3` → Triangle<br />
 Example: `rs4` → Quad<br />
 Example: `rs8` → Octagon<br />
+etc.
 
 **Example:**<br />
 **`/art pipe 251 w10,30,10 rs4 r0,360 res20 wf`**<br /><br />
