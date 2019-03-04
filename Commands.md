@@ -41,16 +41,16 @@ Example: `rs8` → Octagon<br />
 
 **Example:**<br />
 **`/art pipe 251 w10,30,10 rs4 r0,360 res20 wf`**<br /><br />
-![](images/pipe_example_1.png)<br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_1.png)<br />
 
 **Example:**<br />
 **`/art pipe 251 w30,10,30 res10 wf`**<br /><br />
-![](images/pipe_example_2.png)<br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_2.png)<br />
 
 **Example:**<br />
 **`/art pipe 251 w30,10,30 rs3 r0,360 res10`**<br /><br />
-![](images/pipe_example_3.png)<br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_3.png)<br />
 
 **Example:**<br />
 **`/art pipe 251 w10,0 res0.3`**<br /><br />
-![](images/pipe_example_4.png)<br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_3.png)<br />
