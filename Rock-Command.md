@@ -1,17 +1,57 @@
+# Commands
+
+* [/art rock](#art-rock-pattern)
+
 ## `/art rock <pattern>`
+#### Permission:
+`artifact.rocktool`
+#### Description:
+Binds the rock tool to the current main hand item.
+#### Flags:
+* `[s]` stack -
+* `[w]` width -
+* `[dim]` dimension -
+* `[rngMin]` minimum range -
+* `[rngMax]` maximum range -
+* `[wf]` wireframe -
+* `[h]` hollow -
+* `[shape]` shape -
+* `[rx]` horizontal rotation -
+* `[ry]` vertical rotation -
+* `[yoff]` vertical offset -
+* `[type]` type -
 
-### alias:
-**`/art r <pattern>`**
+***
 
-### desc: 
-Erzeugt eine Stein- bzw. Felsstruktur.
+## `/art pipe <pattern>`
+#### Permission:
+`artifact.pipe`
+#### Description:
+Extrudes a circular shape along the current curve.
+#### Flags:
+* `[w]` *width* - defines one or more widths separated by comma
+* `[r]` *rotation* - defines one or more rotations (in degrees) separated by comma
+* `[wf]` *wireframe* - extrudes the shape as wireframe model
+* `[h]` *hollow* - extrudes the shape as hollow body
+* `[points]` *points* - places only the edge points of the extruded shape
+* `[res]` *resolution* - determines the resolution of the current curve (distance between the segments)
+* `[rs]` *rotationsegments* - determines the number of circle segments (shape to extrude)
+Example: `rs3` → Triangle
+Example: `rs4` → Quad
+Example: `rs8` → Octagon
 
-### flags:
-**`[dim]`** dimension<br />
-**`[s]`**<br />
-**`[w]`** width<br />
-**`[h]`** hollow<br />
-**`[wf]`** wireframe<br />
-**`[rngMin]`** range minimum<br />
-**`[rngMax]`** range maximum<br />
-**`[yoff]`** y offset<br />
+**Example:**<br />
+**`/art pipe 251 w10,30,10 rs4 r0,360 res20 wf`**<br /><br />
+![](images/pipe_example_1.png)<br />
+
+**Example:**<br />
+**`/art pipe 251 w30,10,30 res10 wf`**<br /><br />
+![](images/pipe_example_2.png)<br />
+
+**Example:**<br />
+**`/art pipe 251 w30,10,30 rs3 r0,360 res10`**<br /><br />
+![](images/pipe_example_3.png)<br />
+
+**Example:**<br />
+**`/art pipe 251 w10,0 res0.3`**<br /><br />
+![](images/pipe_example_4.png)<br />
