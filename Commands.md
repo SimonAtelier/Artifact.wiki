@@ -1,4 +1,5 @@
 * [/art rock](#art-rock-pattern)
+* [/art pipe](#art-pipe-pattern)
 
 ## `/art rock <pattern>`
 #### Permission:
