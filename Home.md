@@ -13,7 +13,7 @@
 #### Desc: 
 Extrudes a circle along the current curve.
 #### Flags:
-**`[h]`** *hollow*<br />
+**`[h]`** hollow<br />
 **`[w][]`** widths<br />
 **`[wf]`** wireframe<br />
 **`[r][]`** rotations<br />
