@@ -53,4 +53,4 @@ Example: `rs8` → Octagon<br />
 
 **Example:**<br />
 **`/art pipe 251 w10,0 res0.3`**<br /><br />
-![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_3.png)<br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_4.png)<br />
