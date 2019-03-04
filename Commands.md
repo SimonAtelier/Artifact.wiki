@@ -1,5 +1,3 @@
-# Commands
-
 * [/art rock](#art-rock-pattern)
 
 ## `/art rock <pattern>`
