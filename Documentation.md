@@ -37,8 +37,8 @@ Binds the rock tool to the current main hand item.
 #### Description:
 Extrudes a circular shape along the current curve.
 #### Flags:
-* **`[w]`** *width* - defines one or more widths separated by comma
-* **`[r]`** *rotation* - defines one or more rotations (in degrees) separated by comma
+* **`[w][]`** *width* - defines one or more widths separated by comma
+* **`[r][]`** *rotation* - defines one or more rotations (in degrees) separated by comma
 * **`[wf]`** *wireframe* - extrudes the shape as wireframe model
 * **`[h]`** *hollow* - extrudes the shape as hollow body
 * **`[points]`** *points* - places only the edge points of the extruded shape
