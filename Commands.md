@@ -1,3 +1,10 @@
+# Artifact Syntax
+
+**`<>`** required argument<br />
+**`[]`** optional argument (flag)<br />
+**`[][]`** an array argument with values separated by commas like `w20,10,5`<br />
+**`pattern`** a WorldEdit or Fawe pattern like `50%air,50%1`, `#simplex[10][3,3:1,1]` or just a single block id<br />
+
 * [/art rock](#art-rock-pattern)
 * [/art pipe](#art-pipe-pattern)
 
