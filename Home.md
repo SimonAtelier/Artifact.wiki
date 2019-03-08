@@ -7,29 +7,61 @@
 
 # Artifact Commands
 
-### `/art pipe <pattern> [h] [w] [wf] [r] [rs] [points] [res]`
+* [/art rock](#art-rock-pattern)
+* [/art pipe](#art-pipe-pattern)
+
+## `/art rock <pattern>`
+#### Permission:
+`artifact.rocktool`
+#### Description:
+Binds the rock tool to the current main hand item.
+#### Flags:
+* **`[s]`** *stack* -
+* **`[w]`** *width* -
+* **`[dim]`** *dimension* -
+* **`[rngMin]`** *minimum range* -
+* **`[rngMax]`** *maximum range* -
+* **`[wf]`** *wireframe* -
+* **`[h]`** *hollow* -
+* **`[shape]`** *shape* -
+* **`[rx]`** *horizontal rotation* -
+* **`[ry]`** *vertical rotation* -
+* **`[yoff]`** *vertical offset* -
+* **`[type]`** *type* -
+
+***
+
+## `/art pipe <pattern>`
 #### Permission:
 `artifact.pipe`
-#### Desc: 
-Extrudes a circle along the current curve.
+#### Description:
+Extrudes a circular shape along the current curve.
 #### Flags:
-**`[h]`** hollow<br />
-**`[w][]`** widths<br />
-**`[wf]`** wireframe<br />
-**`[r][]`** rotations<br />
-**`[rs]`** rotation segments<br />
-**`[points]`** points<br />
-**`[res]`** resolution<br />
-#### Example:
+* **`[w]`** *width* - defines one or more widths separated by comma
+* **`[r]`** *rotation* - defines one or more rotations (in degrees) separated by comma
+* **`[wf]`** *wireframe* - extrudes the shape as wireframe model
+* **`[h]`** *hollow* - extrudes the shape as hollow body
+* **`[points]`** *points* - places only the edge points of the extruded shape
+* **`[res]`** *resolution* - determines the resolution of the current curve (distance between the segments)
+* **`[rs]`** *rotationsegments* - determines the number of circle segments (shape to extrude)
 
-### `/art build <pattern> [w] [s] [sl] [drop]`
-#### Permission:
-`artifact.build`
-#### Desc: 
-Creates a pathway along the current curve.
-#### Flags:
-**`[w][]`** widths<br />
-**`[s]`** stack<br />
-**`[sl]`** slabs<br />
-**`[drop]`** drop<br />
-#### Example:
+Example: `rs3` → Triangle<br />
+Example: `rs4` → Quad<br />
+Example: `rs8` → Octagon<br />
+etc.
+
+**Example:**<br />
+**`/art pipe 251 w10,30,10 rs4 r0,360 res20 wf`**<br /><br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_1.png)<br />
+
+**Example:**<br />
+**`/art pipe 251 w30,10,30 res10 wf`**<br /><br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_2.png)<br />
+
+**Example:**<br />
+**`/art pipe 251 w30,10,30 rs3 r0,360 res10`**<br /><br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_3.png)<br />
+
+**Example:**<br />
+**`/art pipe 251 w10,0 res0.3`**<br /><br />
+![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_4.png)<br />
