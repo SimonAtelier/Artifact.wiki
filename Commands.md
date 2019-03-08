@@ -7,18 +7,18 @@
 #### Description:
 Binds the rock tool to the current main hand item.
 #### Flags:
-* `**[s]**` *stack* -
-* `**[w]**` *width* -
-* `**[dim]**` *dimension* -
-* `**[rngMin]**` *minimum range* -
-* `**[rngMax]**` *maximum range* -
-* `**[wf]**` *wireframe* -
-* `**[h]**` *hollow* -
-* `**[shape]**` *shape* -
-* `**[rx]**` *horizontal rotation* -
-* `**[ry]**` *vertical rotation* -
-* `**[yoff]**` *vertical offset* -
-* `**[type]**` *type* -
+* **`[s]`** *stack* -
+* **`[w]`** *width* -
+* **`[dim]`** *dimension* -
+* **`[rngMin]`** *minimum range* -
+* **`[rngMax]`** *maximum range* -
+* **`[wf]`** *wireframe* -
+* **`[h]`** *hollow* -
+* **`[shape]`** *shape* -
+* **`[rx]`** *horizontal rotation* -
+* **`[ry]`** *vertical rotation* -
+* **`[yoff]`** *vertical offset* -
+* **`[type]`** *type* -
 
 ***
 
