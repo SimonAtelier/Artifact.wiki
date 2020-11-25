@@ -10,6 +10,17 @@
 * [/art rock](#art-rock-pattern)
 * [/art pipe](#art-pipe-pattern)
 
+***
+
+## `/art oct <size> <height> <pattern>`
+
+#### Description:
+Creates an octagonal shape with the specified size and height.
+#### Parameters:
+* `<size>` - Specifies the length of the straight sides in blocks.
+* `<height>` - Specifies the number of layers along the y-axis in blocks.
+* `<pattern>´- The kind of blocks to build with.
+
 ## `/art rock <pattern>`
 #### Permission:
 `artifact.rocktool`
@@ -65,3 +76,5 @@ etc.
 **Example:**<br />
 **`/art pipe 251 w10,0 res0.3`**<br /><br />
 ![](https://raw.githubusercontent.com/SimonAtelier/SimonAtelier.github.io/master/images/pipe_example_4.png)<br />
+
+***
