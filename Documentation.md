@@ -21,7 +21,7 @@ Creates an octagonal shape with the specified size and height.
 * `<height>` - Specifies the number of layers along the y-axis in blocks.
 * `<pattern>` - The kind of blocks to build with.
 #### Example:
-
+![2020-11-25_03 04 03](https://user-images.githubusercontent.com/28312674/100215741-b0144500-2f11-11eb-9036-c0539abe736a.png)
 
 ## `/art rock <pattern>`
 #### Permission:
