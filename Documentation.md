@@ -19,7 +19,7 @@ Creates an octagonal shape with the specified size and height.
 #### Parameters:
 * `<size>` - Specifies the length of the straight sides in blocks.
 * `<height>` - Specifies the number of layers along the y-axis in blocks.
-* `<pattern>´- The kind of blocks to build with.
+* `<pattern>` - The kind of blocks to build with.
 
 ## `/art rock <pattern>`
 #### Permission:
